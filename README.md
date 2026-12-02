@@ -25,7 +25,7 @@ I'm a BSCS student and web developer focused on building responsive, user-friend
 
 ## 🌱 Currently Learning
 
-- Building stronger JavaScript skills
+- Building stronger developement skills
 - Git & GitHub workflows
 - Shopify theme development and Liquid
 - Improving front-end development and UI implementation
